@@ -1,0 +1,1 @@
+{"description":"One-line three-word production outage alert with a deadpan parenthetical reason.","license":"MIT","name":"three-word-outage-20261217","private":true,"scripts":{"start":"node --experimental-strip-types main.ts"},"type":"module","version":"1.0.0"}
